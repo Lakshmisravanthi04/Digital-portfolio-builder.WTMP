@@ -1,0 +1,248 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #172554;
+}
+
+/* NAVBAR */
+
+.main-navbar {
+    background: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.main-navbar a {
+    text-decoration: none;
+    color: #172554;
+    font-weight: bold;
+}
+
+.main-navbar i {
+    color: #2563eb;
+}
+
+.brand {
+    font-size: 19px;
+}
+
+/* MAIN */
+
+.project-container {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding-bottom: 40px;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.step-label {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.page-heading h1 {
+    font-size: 33px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.page-heading p,
+.help-text {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* PROGRESS */
+
+.progress-track {
+    height: 7px;
+    background: #dbeafe;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+.progress-fill {
+    width: 65%;
+    height: 100%;
+    background: #2563eb;
+    border-radius: 20px;
+}
+
+/* FORM SECTIONS */
+
+.form-section {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    padding: 30px;
+    margin-bottom: 22px;
+}
+
+.form-section h2 {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.form-section h2 i {
+    color: #2563eb;
+    margin-right: 8px;
+}
+
+.form-label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-control {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+.help-text {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* IMAGE PREVIEW */
+
+.image-preview {
+    max-width: 220px;
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+/* PROJECT AND CERTIFICATE CARDS */
+
+.project-grid,
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.project-card,
+.certificate-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px;
+    background: #fff;
+    overflow-wrap: anywhere;
+}
+
+.project-card h3,
+.certificate-card h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.project-card p,
+.certificate-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.card-actions a,
+.card-actions button {
+    font-size: 12px;
+}
+
+.empty-message {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* ACTION BUTTONS */
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.form-actions .btn {
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#statusMessage {
+    font-weight: bold;
+}
+
+/* MOBILE */
+
+@media(max-width: 650px) {
+
+    .project-container {
+        margin: 25px auto;
+    }
+
+    .page-heading h1 {
+        font-size: 26px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    .project-grid,
+    .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-navbar {
+        padding: 16px;
+    }
+
+    .brand {
+        font-size: 14px;
+    }
+
+    .form-actions .btn {
+        font-size: 12px;
+        padding: 10px;
+    }
+}

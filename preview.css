@@ -1,0 +1,723 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #172554;
+}
+
+/* TOOLBAR */
+
+.preview-toolbar {
+    padding: 15px 5%;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.preview-toolbar a,
+.preview-toolbar button {
+    text-decoration: none;
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    display: inline-block;
+}
+
+.preview-toolbar a:first-child {
+    background: #e2e8f0;
+    color: #172554;
+}
+
+.preview-toolbar div {
+    display: flex;
+    gap: 10px;
+}
+
+.loading-message {
+    text-align: center;
+    padding: 60px;
+}
+
+/* COMMON PORTFOLIO */
+
+.portfolio {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: white;
+    min-height: 80vh;
+    padding: 50px;
+}
+
+.portfolio section {
+    margin-top: 45px;
+}
+
+.portfolio h2 {
+    margin-bottom: 20px;
+}
+
+.portfolio p {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-placeholder {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: #dbeafe;
+    display: grid;
+    place-items: center;
+    font-size: 55px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.hero h3 {
+    margin-bottom: 12px;
+}
+
+.item-card {
+    padding: 18px;
+    border-radius: 9px;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-item {
+    padding: 9px 15px;
+    border-radius: 20px;
+}
+
+.portfolio a {
+    overflow-wrap: anywhere;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contact-links a {
+    text-decoration: none;
+}
+
+/* MODERN TEMPLATE */
+
+.portfolio.modern {
+    border-top: 7px solid #2563eb;
+}
+
+.modern h2 {
+    color: #2563eb;
+}
+
+.modern .item-card {
+    background: #eff6ff;
+}
+
+.modern .skill-item {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+/* MINIMAL TEMPLATE */
+
+.portfolio.minimal {
+    font-family: Georgia, serif;
+    color: #292524;
+    border-top: 5px solid #292524;
+}
+
+.minimal .hero {
+    border-bottom: 1px solid #d6d3d1;
+    padding-bottom: 35px;
+}
+
+.minimal .hero h1 {
+    font-family: Georgia, serif;
+}
+
+.minimal h2 {
+    border-bottom: 1px solid #d6d3d1;
+    padding-bottom: 10px;
+}
+
+.minimal .item-card {
+    background: #f5f5f4;
+}
+
+.minimal .skill-item {
+    background: #e7e5e4;
+    color: #44403c;
+}
+
+/* CREATIVE TEMPLATE */
+
+.portfolio.creative {
+    background: #111827;
+    color: #f9fafb;
+    border-top: 7px solid #a855f7;
+}
+
+.creative h2 {
+    color: #c084fc;
+}
+
+.creative .item-card {
+    background: #1f2937;
+    border: 1px solid #374151;
+}
+
+.creative .skill-item {
+    background: #581c87;
+    color: white;
+}
+
+.creative .contact-links a {
+    color: #c4b5fd;
+}
+
+/* MOBILE */
+
+@media(max-width: 650px) {
+
+    .portfolio {
+        margin: 15px;
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .preview-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .preview-toolbar a,
+    .preview-toolbar button {
+        font-size: 11px;
+        padding: 9px;
+    }
+
+    .profile-image,
+    .profile-placeholder {
+        width: 110px;
+        height: 110px;
+    }
+
+}
+
+/* PRINT */
+
+@media print {
+
+    body {
+        background: white;
+    }
+
+    .preview-toolbar {
+        display: none !important;
+    }
+
+    .portfolio {
+        max-width: none;
+        margin: 0;
+        padding: 20px;
+        box-shadow: none;
+    }
+
+    .portfolio a {
+        color: inherit;
+    }
+
+}
+
+/* =================================
+   PORTFOLIO CUSTOMIZATION PANEL
+================================= */
+
+.customization-panel {
+    background: white;
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.customization-panel h2 {
+    font-size: 22px;
+    margin-bottom: 22px;
+    color: #172554;
+}
+
+.customization-panel h3 {
+    font-size: 17px;
+    margin: 25px 0 15px;
+}
+
+.customization-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.control-group label {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.control-group input[type="color"] {
+    width: 100%;
+    height: 42px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.control-group select {
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: white;
+}
+
+.section-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.section-controls label {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.section-controls input {
+    margin-right: 5px;
+}
+
+.customization-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.customization-buttons button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.customization-buttons button:last-child {
+    background: #64748b;
+}
+
+#customizationMessage {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+@media(max-width: 750px) {
+    .customization-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .customization-panel {
+        margin: 15px;
+        padding: 18px;
+    }
+}
+
+@media(max-width: 450px) {
+    .customization-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =====================================
+   FIX: DIFFERENT PRINT DESIGNS
+===================================== */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    body {
+        background: white !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    .preview-toolbar,
+    .customization-panel {
+        display: none !important;
+    }
+
+    .portfolio {
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 25px !important;
+        box-shadow: none !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    /* MODERN PRINT DESIGN */
+
+    .portfolio.modern {
+        background: #ffffff !important;
+        color: #172554 !important;
+        border-top: 7px solid #2563eb !important;
+    }
+
+    .portfolio.modern .item-card {
+        background: #eff6ff !important;
+    }
+
+    .portfolio.modern .skill-item {
+        background: #dbeafe !important;
+        color: #1d4ed8 !important;
+    }
+
+    /* MINIMAL PRINT DESIGN */
+
+    .portfolio.minimal {
+        background: #ffffff !important;
+        color: #292524 !important;
+        font-family: Georgia, serif !important;
+        border-top: 5px solid #292524 !important;
+    }
+
+    .portfolio.minimal .item-card {
+        background: #f5f5f4 !important;
+    }
+
+    .portfolio.minimal .skill-item {
+        background: #e7e5e4 !important;
+        color: #44403c !important;
+    }
+
+    /* CREATIVE PRINT DESIGN */
+
+    .portfolio.creative {
+        background: #111827 !important;
+        color: #f9fafb !important;
+        border-top: 7px solid #a855f7 !important;
+    }
+
+    .portfolio.creative h2 {
+        color: #c084fc !important;
+    }
+
+    .portfolio.creative .item-card {
+        background: #1f2937 !important;
+        border: 1px solid #374151 !important;
+    }
+
+    .portfolio.creative .skill-item {
+        background: #581c87 !important;
+        color: white !important;
+    }
+
+    .portfolio section {
+        break-inside: avoid;
+    }
+}
+
+/* =====================================
+   CUSTOMIZATION COLOR FIX
+===================================== */
+
+.portfolio {
+    --custom-accent: #2563eb;
+    --custom-background: #ffffff;
+    --custom-text: #172554;
+}
+
+/* Portfolio background */
+
+.portfolio {
+    background-color: var(--custom-background) !important;
+}
+
+/* Main text */
+
+.portfolio h1,
+.portfolio h3,
+.portfolio p,
+.portfolio span {
+    color: var(--custom-text);
+}
+
+/* Accent headings */
+
+.portfolio h2 {
+    color: var(--custom-accent) !important;
+}
+
+/* Links */
+
+.portfolio a {
+    color: var(--custom-accent) !important;
+}
+
+/* Skill badges */
+
+.portfolio .skill-item {
+    background-color: var(--custom-accent) !important;
+    color: white !important;
+}
+
+/* Project and certificate borders */
+
+.portfolio .item-card {
+    border-color: var(--custom-accent) !important;
+}
+
+/* Keep creative template readable */
+
+.portfolio.creative {
+    background-color: var(--custom-background) !important;
+}
+/* COMMON PORTFOLIO DESIGN */
+.portfolio {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.portfolio section {
+    margin-bottom: 25px;
+    padding: 22px;
+    border-radius: 12px;
+}
+
+.portfolio h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.portfolio h2 {
+    margin-bottom: 15px;
+}
+
+.portfolio .hero {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.portfolio .profile-image,
+.portfolio .profile-placeholder {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.portfolio .item-card {
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+
+.portfolio .skill-list,
+.portfolio .contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.portfolio .skill-item {
+    padding: 9px 15px;
+    border-radius: 20px;
+}
+
+/* MODERN TEMPLATE */
+.portfolio.modern {
+    background: #eef5ff;
+    color: #183153;
+}
+
+.portfolio.modern .hero {
+    background: #1769aa;
+    color: white;
+}
+
+.portfolio.modern section:not(.hero) {
+    background: white;
+    border-left: 5px solid #1769aa;
+}
+
+.portfolio.modern .item-card {
+    background: #e8f1fc;
+}
+
+.portfolio.modern .skill-item {
+    background: #1769aa;
+    color: white;
+}
+
+/* MINIMAL TEMPLATE */
+.portfolio.minimal {
+    background: white;
+    color: #222;
+    border: 1px solid #ddd;
+    border-radius: 0;
+    font-family: Georgia, serif;
+}
+
+.portfolio.minimal .hero {
+    background: white;
+    border-bottom: 2px solid #222;
+}
+
+.portfolio.minimal section:not(.hero) {
+    background: white;
+    border-bottom: 1px solid #ccc;
+    border-radius: 0;
+}
+
+.portfolio.minimal .item-card {
+    background: #f7f7f7;
+    border-left: 2px solid #555;
+    border-radius: 0;
+}
+
+.portfolio.minimal .skill-item {
+    background: #222;
+    color: white;
+    border-radius: 3px;
+}
+
+/* CREATIVE TEMPLATE */
+.portfolio.creative {
+    background: #fff0f8;
+    color: #54205f;
+}
+
+.portfolio.creative .hero {
+    background: linear-gradient(135deg, #7928ca, #ff65a3);
+    color: white;
+}
+
+.portfolio.creative section:not(.hero) {
+    background: #ffffff;
+    border: 2px solid #f2c5e1;
+    box-shadow: 0 4px 12px rgba(120, 40, 150, 0.10);
+}
+
+.portfolio.creative .item-card {
+    background: #fff0f8;
+    border: 1px solid #e9b5d8;
+}
+
+.portfolio.creative .skill-item {
+    background: #7928ca;
+    color: white;
+}
+
+/* PRINT */
+@media print {
+    .portfolio {
+        box-shadow: none;
+        margin: 0;
+    }
+}
+.portfolio .card,
+.portfolio .education-card,
+.portfolio .project-card,
+.portfolio .certificate-card {
+    color: #ffffff !important;
+}
+
+.portfolio .card p,
+.portfolio .card h3,
+.portfolio .card h4,
+.portfolio .education-card p,
+.portfolio .project-card p,
+.portfolio .certificate-card p {
+    color: #ffffff !important;
+}
+/* CUSTOMIZATION FIX */
+
+#portfolioOutput .portfolio {
+    background-color: var(--custom-background) !important;
+    color: var(--custom-text) !important;
+}
+
+#portfolioOutput .portfolio .hero {
+    background-color: var(--custom-accent) !important;
+}
+
+#portfolioOutput .portfolio h2,
+#portfolioOutput .portfolio a {
+    color: var(--custom-accent) !important;
+}
+
+#portfolioOutput .portfolio .item-card {
+    border-color: var(--custom-accent) !important;
+}
+
+#portfolioOutput .portfolio .skill-item {
+    background-color: var(--custom-accent) !important;
+    color: white !important;
+}

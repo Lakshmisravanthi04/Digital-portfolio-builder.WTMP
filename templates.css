@@ -1,0 +1,295 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #172554;
+}
+
+/* NAVBAR */
+
+.navbar-custom {
+    background: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.navbar-custom a {
+    text-decoration: none;
+    color: #172554;
+    font-weight: bold;
+}
+
+.navbar-custom i {
+    color: #2563eb;
+}
+
+.brand {
+    font-size: 19px;
+}
+
+/* MAIN */
+
+.template-container {
+    max-width: 1150px;
+    margin: 45px auto;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.step-label {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.page-heading h1 {
+    font-size: 34px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.page-heading p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* PROGRESS */
+
+.progress-track {
+    height: 7px;
+    background: #dbeafe;
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+.progress-fill {
+    width: 80%;
+    height: 100%;
+    background: #2563eb;
+    border-radius: 20px;
+}
+
+/* TEMPLATE GRID */
+
+.template-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.template-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.template-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.template-image {
+    height: 230px;
+    overflow: hidden;
+    padding: 20px;
+}
+
+/* MODERN */
+
+.modern-image {
+    background: #eaf1ff;
+    text-align: center;
+}
+
+.mock-navbar {
+    text-align: left;
+    font-size: 11px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.mock-content {
+    margin-top: 35px;
+}
+
+.mock-avatar {
+    background: #2563eb;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin: auto;
+    font-weight: bold;
+}
+
+.mock-content h3 {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.mock-content p {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.mock-button {
+    background: #2563eb;
+    color: white;
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+/* MINIMAL */
+
+.minimal-image {
+    background: #f9fafb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.minimal-title {
+    width: 85%;
+    text-align: left;
+}
+
+.minimal-title h3 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.minimal-title p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.minimal-title hr {
+    margin: 15px 0;
+}
+
+.minimal-title span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin: 12px 0;
+}
+
+/* CREATIVE */
+
+.creative-image {
+    background: #111827;
+    color: white;
+    position: relative;
+}
+
+.creative-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 25px;
+}
+
+.creative-content span {
+    color: #c4b5fd;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.creative-content h3 {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+.creative-content p {
+    color: #d1d5db;
+    font-size: 12px;
+}
+
+.creative-circle {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #7c3aed, #ec4899);
+    right: 5px;
+    top: 45px;
+    opacity: 0.65;
+    z-index: -1;
+}
+
+/* INFO */
+
+.template-info {
+    padding: 22px;
+}
+
+.template-info h3 {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.template-info p {
+    color: #64748b;
+    font-size: 14px;
+    min-height: 55px;
+    line-height: 1.6;
+}
+
+.template-info button {
+    width: 100%;
+    padding: 11px;
+    font-weight: bold;
+}
+
+.selection-message {
+    margin-top: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    .template-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media(max-width: 576px) {
+    .template-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .template-container {
+        margin: 25px auto;
+    }
+
+    .page-heading h1 {
+        font-size: 26px;
+    }
+
+    .navbar-custom {
+        padding: 16px;
+    }
+
+    .brand {
+        font-size: 14px;
+    }
+}

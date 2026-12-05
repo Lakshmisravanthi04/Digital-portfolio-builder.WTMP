@@ -1,0 +1,251 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #172554;
+}
+
+/* NAVIGATION */
+
+.education-navbar {
+    background: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.education-navbar a {
+    text-decoration: none;
+    color: #172554;
+    font-weight: bold;
+}
+
+.education-navbar i {
+    color: #2563eb;
+}
+
+.brand {
+    font-size: 19px;
+}
+
+.back-link {
+    font-size: 14px;
+}
+
+/* PAGE */
+
+.education-container {
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.step-label {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.page-heading h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.page-heading p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* PROGRESS */
+
+.progress-track {
+    height: 7px;
+    background: #dbeafe;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+.progress-fill {
+    width: 45%;
+    height: 100%;
+    background: #2563eb;
+    border-radius: 20px;
+}
+
+/* SECTIONS */
+
+.form-section {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    padding: 30px;
+    margin-bottom: 22px;
+}
+
+.form-section h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.form-section h3 i {
+    color: #2563eb;
+    margin-right: 8px;
+}
+
+.form-label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-control {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+.section-description {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* SKILLS */
+
+.skill-input-group {
+    display: flex;
+    gap: 12px;
+}
+
+.skill-input-group .form-control {
+    flex: 1;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.skill-tag {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 9px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.skill-tag button {
+    border: none;
+    background: transparent;
+    color: #1d4ed8;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* EDUCATION CARDS */
+
+.education-card {
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.education-card h4 {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.education-card p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+.education-card button {
+    margin-top: 10px;
+}
+
+.empty-message {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* BUTTONS */
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.form-actions .btn {
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#educationMessage {
+    font-weight: bold;
+}
+
+/* MOBILE */
+
+@media(max-width: 576px) {
+
+    .education-container {
+        margin: 25px auto;
+    }
+
+    .page-heading h1 {
+        font-size: 26px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    .education-navbar {
+        padding: 16px;
+    }
+
+    .brand {
+        font-size: 14px;
+    }
+
+    .skill-input-group {
+        flex-direction: column;
+    }
+
+    .form-actions .btn {
+        font-size: 12px;
+        padding: 10px;
+    }
+}

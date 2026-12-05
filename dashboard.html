@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Digital Portfolio Builder</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/auth.css">
+
+    <style>
+
+        body {
+            background: #f4f7fc;
+        }
+
+        .dashboard-navbar {
+            background: white;
+            padding: 17px 5%;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .dashboard-brand {
+            font-size: 20px;
+            font-weight: bold;
+            color: #172554;
+        }
+
+        .dashboard-brand i {
+            color: #2563eb;
+            margin-right: 8px;
+        }
+
+        .dashboard-content {
+            padding: 55px 7%;
+        }
+
+        .welcome-card {
+            background: linear-gradient(120deg,#1e40af,#3b82f6);
+            color: white;
+            border-radius: 18px;
+            padding: 40px;
+            margin-bottom: 35px;
+        }
+
+        .welcome-card h1 {
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .welcome-card p {
+            color: #dbeafe;
+        }
+
+        .dashboard-card {
+            background: white;
+            padding: 28px;
+            border-radius: 15px;
+            height: 100%;
+            border: 1px solid #e2e8f0;
+        }
+
+        .dashboard-icon {
+            font-size: 30px;
+            color: #2563eb;
+            margin-bottom: 18px;
+        }
+
+        .dashboard-card h4 {
+            font-weight: bold;
+            font-size: 19px;
+        }
+
+        .dashboard-card p {
+            color: #64748b;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .quick-link {
+            display: block;
+            padding: 15px;
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            color: #172554;
+            text-decoration: none;
+            margin-bottom: 12px;
+        }
+
+        .quick-link:hover {
+            border-color: #2563eb;
+            color: #2563eb;
+        }
+
+        @media(max-width:576px) {
+            .dashboard-content {
+                padding: 30px 18px;
+            }
+
+            .welcome-card {
+                padding: 25px;
+            }
+
+            .welcome-card h1 {
+                font-size: 25px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav class="dashboard-navbar">
+
+        <div class="dashboard-brand">
+            <i class="bi bi-person-workspace"></i>
+            Digital Portfolio Builder
+        </div>
+
+        <button class="btn btn-outline-danger btn-sm"
+            onclick="logoutUser()">
+
+            <i class="bi bi-box-arrow-right"></i>
+            Logout
+
+        </button>
+
+    </nav>
+
+
+    <!-- DASHBOARD -->
+
+    <main class="dashboard-content">
+
+        <div class="welcome-card">
+
+            <h1>
+                Welcome, <span id="userName">Student</span>!
+            </h1>
+
+            <p>
+                Your professional journey starts here.
+                Let's create your digital portfolio.
+            </p>
+
+            <a href="personal.html"
+                class="btn btn-light mt-3">
+
+                <i class="bi bi-plus-circle"></i>
+                Create My Portfolio
+
+            </a>
+
+        </div>
+
+
+        <h3 class="fw-bold mb-4">
+            Your Workspace
+        </h3>
+
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-icon">
+                        <i class="bi bi-person-vcard"></i>
+                    </div>
+
+                    <h4>Personal Information</h4>
+
+                    <p>
+                        Add your name, profile photo,
+                        introduction and contact information.
+                    </p>
+
+                    <a href="personal.html"
+                        class="btn btn-primary">
+                        Add Details
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-icon">
+                        <i class="bi bi-mortarboard"></i>
+                    </div>
+
+                    <h4>Education and Skills</h4>
+
+                    <p>
+                        Add your academic qualifications
+                        and technical skills.
+                    </p>
+
+                    <a href="education.html"
+                        class="btn btn-primary">
+                        Add Education
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-icon">
+                        <i class="bi bi-code-square"></i>
+                    </div>
+
+                    <h4>Projects</h4>
+
+                    <p>
+                        Showcase your academic and
+                        personal projects.
+                    </p>
+
+                    <a href="projects.html"
+                        class="btn btn-primary">
+                        Add Projects
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-icon">
+                        <i class="bi bi-palette"></i>
+                    </div>
+
+                    <h4>Choose Template</h4>
+
+                    <p>
+                        Select your favorite professional
+                        portfolio design.
+                    </p>
+
+                    <a href="templates.html"
+                        class="btn btn-primary">
+                        View Templates
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-icon">
+                        <i class="bi bi-eye"></i>
+                    </div>
+
+                    <h4>Portfolio Preview</h4>
+
+                    <p>
+                        Preview your completed portfolio
+                        before downloading.
+                    </p>
+
+                    <a href="preview.html"
+                        class="btn btn-primary">
+                        Preview Portfolio
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-icon">
+                        <i class="bi bi-file-earmark-pdf"></i>
+                    </div>
+
+                    <h4>Download Portfolio</h4>
+
+                    <p>
+                        Print and save your completed
+                        portfolio as a PDF.
+                    </p>
+
+                    <a href="preview.html"
+                        class="btn btn-primary">
+                        Download Portfolio
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <h3 class="fw-bold mt-5 mb-3">
+            Quick Links
+        </h3>
+
+
+        <a href="personal.html" class="quick-link">
+            <i class="bi bi-plus-circle"></i>
+            Start a New Portfolio
+        </a>
+
+        <a href="templates.html" class="quick-link">
+            <i class="bi bi-grid"></i>
+            Explore Portfolio Templates
+        </a>
+
+        <a href="index.html" class="quick-link">
+            <i class="bi bi-house"></i>
+            Back to Home Page
+        </a>
+
+    </main>
+
+
+    <script src="js/auth.js"></script>
+
+    <script>
+
+        if (checkDemoLogin()) {
+
+            const savedUser = JSON.parse(
+                localStorage.getItem("demoProfile") || "null"
+            );
+
+            if (savedUser) {
+
+                document.getElementById("userName").textContent =
+                    savedUser.name;
+
+            }
+
+        }
+
+    </script>
+    <script>
+    const name = sessionStorage.getItem("demoUserName");
+
+    if (name) {
+        document.getElementById("userName").textContent = name;
+    }
+</script>
+
+</body>
+</html>
